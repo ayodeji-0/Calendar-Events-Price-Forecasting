@@ -1,10 +1,13 @@
+# Config File - Contains API keys and settings for Python projects
+config.py
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[cod]
 *$py.class
 
 # C extensions
-*.so
+*.soC:\Users\oayod\OneDrive\Documents\Seeking Alpha\IAMTRADER
 
 # Distribution / packaging
 .Python
